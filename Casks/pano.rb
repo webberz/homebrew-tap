@@ -1,6 +1,6 @@
 cask "pano" do
-  version "1.4.1"
-  sha256 "ee23eff9fa619a0ba974430f82a80fb1af1e308554d180b55d1990a12faf625f"
+  version "1.5.0"
+  sha256 "9a17d45c616717b94f55987daad4073f7c9232875ad3f4fafb2047beec27a404"
 
   url "https://updates.getpano.app/stable/#{version}/Pano-#{version}.dmg"
   name "Pano"
